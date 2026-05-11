@@ -1,0 +1,389 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+
+<head>
+	<meta charset="UTF-8" />
+	<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>academysalehi</title>
+	<link href="./../src/style.css" rel="stylesheet" />
+</head>
+
+<body class="font-display">
+	<!-- Menu-Mobile -->
+	<nav>
+		<!-- drawer button-->
+		<div class="p-2 lg:hidden flex justify-between items-center border-b border-[#dbd8d8] bg-white">
+			<h2 class="font-semibold text-base">
+				آکادمی شورین کمپو صالحی
+			</h2>
+			<button class="inline-flex items-center justify-center font-medium text-sm px-4 py-2.5" type="button"
+				data-drawer-target="drawer-navigation" data-drawer-show="drawer-navigation"
+				aria-controls="drawer-navigation">
+				<i class="fa-solid fa-bars"></i>
+			</button>
+		</div>
+		<!-- drawer component -->
+		<div id="drawer-navigation"
+			class="fixed top-0 left-0 z-40 h-screen p-4 overflow-y-auto transition-transform -translate-x-full bg-neutral-primary-soft w-56 border-e border-default"
+			tabindex="-1" aria-labelledby="drawer-navigation-label">
+			<div class="border-b border-default pb-4 flex items-center">
+				<h3>منو</h3>
+				<button type="button" data-drawer-hide="drawer-navigation" aria-controls="drawer-navigation"
+					class="text-body bg-transparent hover:text-heading hover:bg-neutral-tertiary rounded-base w-9 h-9 absolute top-2.5 end-2.5 flex items-center justify-center">
+					<svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+						fill="none" viewBox="0 0 24 24">
+						<path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+							d="M6 18 17.94 6M18 18 6.06 6" />
+					</svg>
+					<span class="sr-only">Close menu</span>
+				</button>
+			</div>
+			<div class="py-5 overflow-y-auto">
+				<div>
+					<ul class="flex flex-col gap-4">
+						<li>
+							<a href="#" class="text-rose-800">
+								صفحه اصلی
+							</a>
+						</li>
+						<li>
+							<a href="#" class="text-neutral-800 hover:text-rose-800">
+								درباره ما
+							</a>
+						</li>
+						<li>
+							<a href="#" class="text-neutral-800 hover:text-rose-800">
+								تماس با ما
+							</a>
+						</li>
+					</ul>
+				</div>
+			</div>
+		</div>
+	</nav>
+
+	<!-- Menu-Desktop -->
+	<nav id="navbar" class="sticky top-0 h-fit z-10 transition-all duration-300">
+		<div class="container mx-auto py-2 hidden lg:flex justify-between items-center">
+			<div>
+				<ul class="flex gap-4">
+					<li>
+						<a href="#" class="text-rose-800">
+							صفحه اصلی
+						</a>
+					</li>
+					<li>
+						<a href="#" class="text-neutral-800 hover:text-rose-800">
+							درباره ما
+						</a>
+					</li>
+					<li>
+						<a href="#" class="text-neutral-800 hover:text-rose-800">
+							تماس با ما
+						</a>
+					</li>
+				</ul>
+			</div>
+			<div>
+				<img src="./../src/assets/logo-menu.png" alt="shorin-kempo">
+			</div>
+			<div class="flex items-center gap-4">
+				<!-- Modal toggle -->
+				<button data-modal-target="popup-modal" data-modal-toggle="popup-modal" class="cursor-pointer" type="button">
+					<i class="fa-solid fa-magnifying-glass text-xl text-rose-800"></i>
+				</button>
+				<a href="#" class="text-white bg-[#bd0d1a] hover:bg-[#af0c18] py-1 px-3">
+					تماس با ما
+				</a>
+			</div>
+		</div>
+	</nav>
+
+	<!-- Main modal -->
+	<div id="popup-modal" tabindex="-1" class="hidden overflow-y-auto overflow-x-hidden fixed top-0 right-0 left-0 z-50 justify-center items-center w-full md:inset-0 h-[calc(100%-1rem)] max-h-full">
+		<div class="relative p-4 w-full max-w-md max-h-full">
+			<div class="relative bg-neutral-primary-soft border border-default rounded-base shadow-sm p-4 md:p-6">
+				<form class="flex items-center max-w-lg mx-auto space-x-2">   
+					<label for="voice-search" class="sr-only">جستجو</label>
+					<div class="relative w-full">
+						<div class="absolute inset-y-0 start-0 flex items-center ps-3 pointer-events-none">
+						</div>
+						<input type="text" id="voice-search" class="block w-full ps-9 pe-3 py-2.5 bg-neutral-secondary-medium border border-default-medium text-heading text-sm rounded-base focus:ring-brand focus:border-brand shadow-xs placeholder:text-body" placeholder="جستجو..." />
+					</div>
+					<button type="submit" class="inline-flex items-center cursor-pointer text-white bg-[#bd0d1a] hover:bg-[#af0c16] box-border border border-transparent focus:ring-4 focus:ring-brand-medium shadow-xs font-medium leading-5 rounded-base text-sm px-4 py-2.5 focus:outline-none">
+						<i class="fa-brands fa-sistrix text-white me-1"></i>
+						جستجو
+					</button>
+				</form>
+			</div>
+		</div>
+	</div>
+
+	<!-- single -->
+	<section class="container mx-auto px-4 lg:px-auto flex flex-col lg:flex-row gap-5 my-20">
+		<article class="w-full lg:w-9/12">
+			<h1 class="text-lg font-semibold lg:text-2xl lg:font-bold ">
+				جدال نفس‌گیر وزنه‌بردار ایرانی با پسرک شیرینی‌فروش در المپیک
+			</h1>
+			<div class="flex gap-5 text-[#777] my-8">
+				<div class="flex items-center gap-2">
+					<i class="fa-solid fa-layer-group"></i>
+					<span>ورزشی</span>
+				</div>
+				<div class="flex items-center gap-2">
+					<i class="fa-regular fa-clock"></i>
+					<span>12:24</span>
+				</div>
+				<div class="flex items-center gap-2">
+					<i class="fa-regular fa-calendar-days"></i>
+					<span>1403/02/01</span>
+				</div>
+			</div>
+			<div>
+				<img src="./../src/assets/post.png" alt="post" class="rounded-lg">
+			</div>
+			<div class="text-[#444] text-justify mt-8 border-b border-[#eee]">
+				<p class="mb-5">
+					میرمصطفی جوادی با حضور در پیکار‌های جام جهانی تایلند موفق شد نخستین سهمیه وزنه‌برداری ایران برای
+					المپیک پاریس را به نام خود ثبت کند. پیش از جوادی کیانوش رستمی دارنده نشان طلا و نقره المپیک مدعی این
+					دسته بود که غیبت او در رقابت‌های جهانی عربستان موجب حذف این پولادمرد از چرخه انتخابی المپیک شد.
+					جوادی با ثبت مجموع ۳۸۴ کیلوگرم در مسابقات جهانی ۲۰۲۳ ریاض سهمیه ایران را در این وزن قطعی کرد.
+				</p>
+				<p class="mb-5">
+					جوادی هر چند که با عنوان نایب قهرمانی و قهرمانی جهان گام به پاریس می‌گذارد، اما مسیر برای رسیدن به
+					مدال المپیک سخت و ناهمواری زیادی دارد، زیرا در این وزن کارلوس ناسار بلغاری، لوپز لوپز کلمبیایی، لی
+					دایین چینی، سانچز ونزوئلایی، ماریو ربو الز مولداوی و آنتونیو پیزولاتو از ایتالیا برای کسب نشان
+					المپیک خواهند جنگید.
+				</p>
+				<p class="mb-5">
+					از دسته ۸۹ کیلوگرم به عنوان دسته‌های میان وزنی یاد می‌شود. این دسته به خاطر حذف دسته‌های ۸۱ و ۹۶
+					کیلوگرم از المپیک به میدانی برای قهرمانان بزرگ تبدیل شده است قهرمانانی که در هر رقابت برای رکوردشکنی
+					خیز برخواهند داشت.
+				</p>
+			</div>
+			<!-- similar posts -->
+			<div class="my-5 pb-5 border-b border-[#eee]">
+				<h4 class="font-bold text-lg lg:text-xl">مطالب مشابه</h4>
+				<div class="grid grid-cols-1 lg:grid-cols-2 xl:grid-cols-3 gap-5 mt-5">
+					<div class="bg-neutral-primary-soft block max-w-sm border border-default rounded-base shadow-xs">
+						<a href="#">
+							<img class="rounded-t-base" src="./../src/assets/post.png" alt="" />
+						</a>
+						<div class="p-4 text-center">
+							<a href="#">
+								<h5 class="text-sm lg:text-xl font-semibold tracking-tight text-heading">
+									لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده از طراحان
+									گرافیک است.
+								</h5>
+							</a>
+						</div>
+						<div class="flex justify-between items-center p-3">
+							<span class="text-xs lg:text-sm text-gray-600">
+								14 اردیبهشت
+							</span>
+							<a href="#" class="text-[#bd0d1a] hover:text-[#af0c18] text-xs lg:text-sm">
+								ادامه مطلب
+							</a>
+						</div>
+					</div>
+					<div class="bg-neutral-primary-soft block max-w-sm border border-default rounded-base shadow-xs">
+						<a href="#">
+							<img class="rounded-t-base" src="./../src/assets/post.png" alt="" />
+						</a>
+						<div class="p-4 text-center">
+							<a href="#">
+								<h5 class="text-sm lg:text-xl font-semibold tracking-tight text-heading">
+									لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده از طراحان
+									گرافیک است.
+								</h5>
+							</a>
+						</div>
+						<div class="flex justify-between items-center p-3">
+							<span class="text-xs lg:text-sm text-gray-600">
+								14 اردیبهشت
+							</span>
+							<a href="#" class="text-[#bd0d1a] hover:text-[#af0c18] text-xs lg:text-sm">
+								ادامه مطلب
+							</a>
+						</div>
+					</div>
+					<div class="bg-neutral-primary-soft block max-w-sm border border-default rounded-base shadow-xs">
+						<a href="#">
+							<img class="rounded-t-base" src="./../src/assets/post.png" alt="" />
+						</a>
+						<div class="p-4 text-center">
+							<a href="#">
+								<h5 class="text-sm lg:text-xl font-semibold tracking-tight text-heading">
+									لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده از طراحان
+									گرافیک است.
+								</h5>
+							</a>
+						</div>
+						<div class="flex justify-between items-center p-3">
+							<span class="text-xs lg:text-sm text-gray-600">
+								14 اردیبهشت
+							</span>
+							<a href="#" class="text-[#bd0d1a] hover:text-[#af0c18] text-xs lg:text-sm">
+								ادامه مطلب
+							</a>
+						</div>
+					</div>
+				</div>
+			</div>
+
+			<!-- commet -->
+			<div class="my-5 pb-5 border-b border-[#eee]">
+				<h4 class="font-bold text-lg lg:text-xl">دیدگاهتان را بنویسید</h4>
+				<p class="text-[#777] my-5">
+					نشانی ایمیل شما منتشر نخواهد شد. بخش‌های موردنیاز علامت‌گذاری شده‌اند *
+				</p>
+				<form action="" class="text-[#777] flex flex-col gap-5">
+					<div>
+						<label for="comment">دیدگاه*</label>
+						<textarea name="comment" id="comment" class="border border-[#dbdbdb] rounded-md w-full mt-2 p-2"
+							rows="8"></textarea>
+					</div>
+					<div class="flex flex-col lg:flex-row gap-5">
+						<div class="w-full lg:w-1/2 flex flex-col gap-2">
+							<label for="name">نام (الزامی)</label>
+							<input type="text" id="name" class="border border-[#dbdbdb] rounded-md p-2">
+						</div>
+						<div class="w-full lg:w-1/2 flex flex-col gap-2">
+							<label for="email">ایمیل</label>
+							<input type="email" id="email" class="border border-[#dbdbdb] rounded-md p-2">
+						</div>
+					</div>
+					<button type="submit" class="text-base lg:text-lg text-white bg-gray-600 hover:bg-gray-700 rounded-md cursor-pointer py-2 px-5 w-fit">
+						فرستادن دیدگاه
+					</button>
+
+				</form>
+			</div>
+		</article>
+		<aside class="w-full lg:w-3/12 lg:sticky lg:top-50 lg:h-fit">
+			<div class="flex flex-col gap-8">
+				<div class="bg-white border border-[#dbdada] rounded-sm p-2 lg:p-8 shadow-sm">
+					<h3 class="text-lg lg:text-xl font-medium lg:font-semibold border-b border-[#eee] pb-3 mb-3">
+						آخرین مطالب
+					</h3>
+					<ul class="flex flex-col gap-2 text-sm lg:text-base">
+						<li>
+							<a href="#" class="hover:text-[#bd0d1a] transition duration-300">
+								مطلب آخر
+							</a>
+						</li>
+						<li>
+							<a href="#" class="hover:text-[#bd0d1a] transition duration-300">
+								مطلب آخر
+							</a>
+						</li>
+						<li>
+							<a href="#" class="hover:text-[#bd0d1a] transition duration-300">
+								مطلب آخر
+							</a>
+						</li>
+						<li>
+							<a href="#" class="hover:text-[#bd0d1a] transition duration-300">
+								مطلب آخر
+							</a>
+						</li>
+					</ul>
+				</div>
+				<div class="bg-white border border-[#dbdada] rounded-sm p-2 lg:p-8 shadow-sm">
+					<h3 class="text-lg lg:text-xl font-medium lg:font-semibold border-b border-[#eee] pb-3 mb-3">
+						دسته ها
+					</h3>
+					<ul class="flex flex-col gap-2 text-sm lg:text-base">
+						<li>
+							<a href="#" class="hover:text-[#bd0d1a] transition duration-300">
+								ورزشی
+							</a>
+						</li>
+						<li>
+							<a href="#" class="hover:text-[#bd0d1a] transition duration-300">
+								سیاسی
+							</a>
+						</li>
+						<li>
+							<a href="#" class="hover:text-[#bd0d1a] transition duration-300">
+								تکواندو
+							</a>
+						</li>
+						<li>
+							<a href="#" class="hover:text-[#bd0d1a] transition duration-300">
+								کاراته
+							</a>
+						</li>
+					</ul>
+				</div>
+			</div>
+		</aside>
+	</section>
+
+	<!-- footer -->
+	<footer class="bg-[#181818] p-5 lg:py-18">
+		<div class="flex flex-col lg:flex-row gap-8 container mx-auto text-white">
+			<div class="w-full lg:w-2/5 flex gap-5">
+				<img src="./../src/assets/logo-icon.png" alt="logo" class="w-24 h-24 lg:w-36 lg:h-auto">
+				<div class="flex flex-col gap-3">
+					<h3 class="text-lg lg:text-xl font-bold">عنوان تست</h3>
+					<p class="text-xs lg:text-sm">
+						لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده از طراحان گرافیک است.
+						چاپگرها
+						و
+						متون بلکه روزنامه و مجله در ستون و سطرآنچنان که لازم است و برای شرایط فعلی تکنولوژی مورد نیاز و
+						کاربردهای متنوع با هدف بهبود ابزارهای کاربردی می باشد.
+					</p>
+				</div>
+			</div>
+			<div class="w-full lg:w-1/5">
+				<h3 class="text-lg lg:text-xl font-bold">دسترسی ها</h3>
+				<ul class="flex flex-col gap-2 mt-4">
+					<li>
+						<a href="#" class="hover:text-[#bd0d1a] transition duration-300">متن تست</a>
+					</li>
+					<li>
+						<a href="#" class="hover:text-[#bd0d1a] transition duration-300">متن تست</a>
+					</li>
+					<li>
+						<a href="#" class="hover:text-[#bd0d1a] transition duration-300">متن تست</a>
+					</li>
+				</ul>
+			</div>
+			<div class="w-full lg:w-1/5">
+				<h3 class="text-lg lg:text-xl font-bold">بخش ها</h3>
+				<ul class="flex flex-col gap-2 mt-4">
+					<li>
+						<a href="#" class="hover:text-[#bd0d1a] transition duration-300">متن تست</a>
+					</li>
+					<li>
+						<a href="#" class="hover:text-[#bd0d1a] transition duration-300">متن تست</a>
+					</li>
+					<li>
+						<a href="#" class="hover:text-[#bd0d1a] transition duration-300">متن تست</a>
+					</li>
+				</ul>
+			</div>
+			<div class="w-full lg:w-1/5">
+				<h3 class="text-lg lg:text-xl font-bold">شبکه های اجتماعی</h3>
+				<ul class="flex flex-col gap-2 mt-4">
+					<li>
+						<a href="#" class="hover:text-[#bd0d1a] transition duration-300">متن تست</a>
+					</li>
+					<li>
+						<a href="#" class="hover:text-[#bd0d1a] transition duration-300">متن تست</a>
+					</li>
+					<li>
+						<a href="#" class="hover:text-[#bd0d1a] transition duration-300">متن تست</a>
+					</li>
+				</ul>
+			</div>
+		</div>
+
+	</footer>
+
+	<script type="module" src="./../src/main.js"></script>
+</body>
+
+</html>
